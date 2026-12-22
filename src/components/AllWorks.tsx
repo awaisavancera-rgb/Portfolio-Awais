@@ -45,8 +45,8 @@ export const ProjectCard = ({ project }: { project: any }) => {
                         src={project.bgImage}
                         alt={`${project.title} background`}
                         fill
+                        sizes="(max-width: 768px) 100vw, 50vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </div>
                 {/* Inner Centered Image */}
@@ -55,8 +55,8 @@ export const ProjectCard = ({ project }: { project: any }) => {
                         src={project.innerImage}
                         alt={`${project.title} inner`}
                         fill
+                        sizes="(max-width: 768px) 85vw, 40vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </div>
                 {/* Hover Banner with Tag */}

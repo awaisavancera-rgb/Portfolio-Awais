@@ -54,11 +54,11 @@ export default function ContactPage() {
                         <div className={styles.imageWrapper} ref={imageRef}>
                             <Image
                                 src="/Cinematic Stairwell Light and Shadows.png"
-                                alt="Woman Staircase"
+                                alt="Contact Studio"
                                 fill
                                 priority
+                                sizes="(max-width: 768px) 100vw, 50vw"
                                 style={{ objectFit: "cover", objectPosition: "center" }}
-                                unoptimized
                             />
                         </div>
                     </div>

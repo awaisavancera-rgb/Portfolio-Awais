@@ -69,8 +69,8 @@ export function FaqSection() {
                             src="/muhammad-awais-main-banner.png"
                             alt="FAQ Portrait"
                             fill
+                            sizes="160px"
                             style={{ objectFit: 'cover' }}
-                            unoptimized
                         />
                     </div>
                     <h3 className={styles.heading}>

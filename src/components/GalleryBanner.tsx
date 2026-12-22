@@ -95,8 +95,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/n6qKLSNOWse4XjIvQ1XrrD66oE.png"
                         alt="Woman On The Grass"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -106,8 +106,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/iiGTolB7dNCehqd8pKKhmB9uo.png"
                         alt="Woman"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -117,8 +117,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/dfa6kXeZNdp07AUexK86lC0Av1Q.png"
                         alt="Afro"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -128,8 +128,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/KLvrs0tg1z4LY8ajUcoLnr8I8U.png"
                         alt="Man Reading"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -139,8 +139,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/ykB2unblGBc4DohSe1vhH0DUD4.png"
                         alt="Woman In The Red BG"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -150,8 +150,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/YxK2kyMSXDwqtlKpiPq0jLJ9o.png"
                         alt="Black Man"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
 
@@ -173,8 +173,8 @@ export function GalleryBanner({ title = "Works©" }: { title?: string }) {
                         src="https://framerusercontent.com/images/OSi9o75iDVuZiGamIk9aSmb6HHI.png"
                         alt="Woman Garden Pose"
                         fill
+                        sizes="(max-width: 768px) 40vw, 22vw"
                         style={{ objectFit: 'cover' }}
-                        unoptimized
                     />
                 </motion.div>
             </div>

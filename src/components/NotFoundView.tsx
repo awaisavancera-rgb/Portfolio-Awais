@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
@@ -159,12 +160,13 @@ export function NotFoundView() {
                                         title={project.title}
                                         aria-label={`View ${project.title} project`}
                                     >
-                                        <img
+                                        <Image
                                             src={project.innerImage}
                                             alt={project.title}
+                                            fill
+                                            sizes="(max-width: 768px) 120px, 180px"
                                             className={styles.cardImage}
-                                            loading="eager"
-                                            decoding="async"
+                                            priority
                                         />
                                         <div className={styles.cardOverlay}>
                                             <span className={styles.cardTitle}>{project.title}</span>

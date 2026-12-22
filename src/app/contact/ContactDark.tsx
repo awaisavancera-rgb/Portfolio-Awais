@@ -3,6 +3,7 @@
 import styles from "./contactDark.module.css";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
 import { useState } from "react";
+import { trackEvent } from "@/components/AnalyticsTracker";
 
 export function ContactDark() {
     const [fullName, setFullName] = useState("");
@@ -42,6 +43,9 @@ export function ContactDark() {
             });
 
             if (response.ok) {
+                trackEvent("contact_form_submit", {
+                    inquiry_type: selectedPlan,
+                });
                 setStatus("success");
                 setStatusMessage("Thank you! Your inquiry has been sent to Awais.");
                 setFullName("");

@@ -121,7 +121,8 @@ export default function WorkDetailPage(props: { params: Promise<{ slug: string }
                             alt={`${project.title} image ${idx + 1}`}
                             width={1200}
                             height={800}
-                            unoptimized
+                            sizes="(max-width: 768px) 100vw, 65vw"
+                            priority={idx === 0}
                             className={styles.galleryImage}
                         />
                     ))}

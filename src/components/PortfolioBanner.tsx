@@ -2,6 +2,7 @@
 
 import styles from "./portfolioBanner.module.css";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -32,12 +33,13 @@ export function PortfolioBanner() {
                         className={styles.imageWrapper}
                         style={{ y: yTransform }}
                     >
-                        <img
-                            alt="Woman Staircase"
-                            decoding="async"
-                            data-nimg="fill"
+                        <Image
+                            alt="Portfolio Studio"
                             src="/Cinematic Stairwell Light and Shadows.png"
-                            style={{ position: 'absolute', height: '100%', width: '100%', inset: '0px', objectFit: 'cover', objectPosition: 'center center', color: 'transparent' }}
+                            fill
+                            priority
+                            sizes="(max-width: 768px) 100vw, 50vw"
+                            style={{ objectFit: 'cover', objectPosition: 'center center' }}
                         />
                     </motion.div>
                 </div>

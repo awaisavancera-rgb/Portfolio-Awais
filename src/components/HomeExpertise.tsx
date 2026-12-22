@@ -272,13 +272,13 @@ export const HomeExpertise = () => {
                                                     <div className={styles.leftGroup}>
                                                         <div className={styles.imagesStack}>
                                                             <div className={styles.imageLayer1}>
-                                                                <Image src={item.images[0]} alt={`${item.title} 1`} fill style={{ objectFit: 'cover' }} unoptimized />
+                                                                <Image src={item.images[0]} alt={`${item.title} 1`} fill sizes="200px" style={{ objectFit: 'cover' }} />
                                                             </div>
                                                             <div className={styles.imageLayer2}>
-                                                                <Image src={item.images[1]} alt={`${item.title} 2`} fill style={{ objectFit: 'cover' }} unoptimized />
+                                                                <Image src={item.images[1]} alt={`${item.title} 2`} fill sizes="200px" style={{ objectFit: 'cover' }} />
                                                             </div>
                                                             <div className={styles.imageLayer3}>
-                                                                <Image src={item.images[2]} alt={`${item.title} 3`} fill style={{ objectFit: 'cover' }} unoptimized />
+                                                                <Image src={item.images[2]} alt={`${item.title} 3`} fill sizes="200px" style={{ objectFit: 'cover' }} />
                                                             </div>
                                                         </div>
 

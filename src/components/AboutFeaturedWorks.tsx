@@ -53,8 +53,8 @@ function FeaturedCardItem({ project }: CardItemProps) {
                             src={project.bgImage}
                             alt={`${project.title} background`}
                             fill
+                            sizes="(max-width: 768px) 100vw, 50vw"
                             style={{ objectFit: "cover" }}
-                            unoptimized
                         />
                     </div>
 
@@ -64,8 +64,8 @@ function FeaturedCardItem({ project }: CardItemProps) {
                             src={project.innerImage}
                             alt={`${project.title} mockup`}
                             fill
+                            sizes="(max-width: 768px) 85vw, 40vw"
                             style={{ objectFit: "cover" }}
-                            unoptimized
                         />
                     </div>
 

@@ -114,6 +114,7 @@ export default function Banner() {
                             alt="Muhammad Awais"
                             fill
                             priority
+                            sizes="(max-width: 768px) 90vw, 45vw"
                             style={{ objectFit: 'contain', objectPosition: 'bottom' }}
                         />
                     </motion.div>
