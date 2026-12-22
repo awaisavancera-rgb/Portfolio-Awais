@@ -55,6 +55,11 @@ export const metadata: Metadata = {
   authors: [{ name: "Muhammad Awais", url: SITE_URL }],
   creator: "Muhammad Awais",
   publisher: "Muhammad Awais",
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
   alternates: {
     canonical: "/",
   },
@@ -95,10 +100,10 @@ export const metadata: Metadata = {
   },
   ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION
     ? {
-        verification: {
-          google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
-        },
-      }
+      verification: {
+        google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
+      },
+    }
     : {}),
 };
 
