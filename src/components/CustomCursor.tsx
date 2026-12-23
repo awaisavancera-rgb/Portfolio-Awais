@@ -70,12 +70,15 @@ export function CustomCursor() {
 
             const target = e.target as HTMLElement | null;
 
-            // Check if hovering over an element with its own dedicated cursor or native cursor (e.g. AllWorks / AboutFeaturedWorks / Home Portfolio Card)
-            const hasCustomCursor = target?.closest(
-                "[data-cursor='none'], [data-cursor='view'], [data-home-portfolio-card='true']"
-            );
+            // Hide custom dot over dedicated-cursor elements OR native interactive controls (buttons, links, inputs, cursor:pointer items)
+            const shouldHideCustomCursor =
+                Boolean(
+                    target?.closest(
+                        "[data-cursor='none'], [data-cursor='view'], [data-home-portfolio-card='true'], a, button, input, textarea, select, [role='button'], .primary-btn, summary"
+                    )
+                ) || (target ? window.getComputedStyle(target).cursor === "pointer" : false);
 
-            if (hasCustomCursor) {
+            if (shouldHideCustomCursor) {
                 if (isVisibleRef.current) {
                     isVisibleRef.current = false;
                     gsap.to(cursor, { opacity: 0, scale: 0, duration: 0.15, overwrite: "auto" });
