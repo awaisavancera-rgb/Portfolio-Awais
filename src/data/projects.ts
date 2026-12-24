@@ -1,6 +1,132 @@
-export const projects = [
+export interface ProjectHighlightGroup {
+    heading: string;
+    items: string[];
+}
+
+export interface ProjectItem {
+    id: string;
+    title: string;
+    slug: string;
+    tag: string;
+    platform: string;
+    industry: string;
+    bgImage: string;
+    innerImage: string;
+    date: string;
+    description: string;
+    client: string;
+    duration: string;
+    location: string;
+    link: string;
+    gallery: string[];
+    highlights?: ProjectHighlightGroup[];
+}
+
+export const projects: ProjectItem[] = [
     {
         id: "01",
+        title: "Matanzas Chiropractic",
+        slug: "matanzas-chiropractic",
+        tag: "WordPress / Elementor / SEO",
+        platform: "WordPress",
+        industry: "Healthcare & Consulting",
+        bgImage: "/Matanzas Chiropractic bg image.jpg",
+        innerImage: "/Matanzas Chiropractic Laptop Mockup.png",
+        date: "December 6, 2026",
+        description: "Redesigned and rebuilt the website for a chiropractic and spine injury clinic in St. Augustine, Florida, on WordPress and Elementor. Created a clean, trust-focused design with clear service pages, a mobile call button and accurate clinic information. Set up technical and local SEO with Yoast, schema markup, Search Console, GA4 with phone-call tracking, and Microsoft Clarity. Prepared the site for AI search with an llms.txt file and AI-crawler-friendly settings, optimized Google Business Profile, Bing Places and Apple Business, and now manage ongoing SEO, blog content and social media every month.",
+        client: "Matanzas Chiropractic and Spine Injury Center",
+        duration: "3 - 4 Weeks + Ongoing Monthly SEO",
+        location: "St. Augustine, Florida, USA",
+        link: "https://matanzaschiropractic.com",
+        gallery: [
+            "/Matanzas Chiropractic Laptop Mockup.png"
+        ],
+        highlights: [
+            {
+                heading: "Website Development",
+                items: [
+                    "Full redesign in WordPress + Elementor, using the logo's colors",
+                    "Service pages: back pain, foot pain, shockwave therapy (ESWT), and more",
+                    "Sticky \"Call Now\" bar on mobile, click-to-call links",
+                    "Contact form with email delivery through SMTP",
+                    "Speed setup with LiteSpeed Cache and WebP images",
+                    "Clean HTML blog posts with internal links"
+                ]
+            },
+            {
+                heading: "SEO & AEO",
+                items: [
+                    "Yoast SEO titles, meta descriptions and focus keyphrases for every page",
+                    "LocalBusiness and FAQ schema",
+                    "XML sitemap, Google Search Console setup, fixing indexing issues",
+                    "301 redirects for old broken URLs (Redirection plugin)",
+                    "robots.txt and llms.txt for AI search tools (ChatGPT, Perplexity, Claude)",
+                    "GA4 with a phone_click event, Microsoft Clarity",
+                    "Google Business Profile optimization, plus Bing Places and Apple Business setup",
+                    "Monthly SEO blog posts approved by the doctor"
+                ]
+            }
+        ]
+    },
+    {
+        id: "02",
+        title: "Kibble Ferrier Consulting",
+        slug: "kibble-ferrier-consulting",
+        tag: "WordPress / Cliniko",
+        platform: "WordPress",
+        industry: "Healthcare & Consulting",
+        bgImage: "/Kibble Ferrier Consulting bg image.jpg",
+        innerImage: "/Kibble Ferrier Consulting Laptop Mockup.png",
+        date: "November 2026",
+        description: "Built a calm, uncluttered WordPress & Elementor website for a UK-based paediatric occupational therapy and speech & language consultancy serving neurodivergent clients and families. Integrated Cliniko online booking with Stripe payments for 50-minute joint video consultations, 4 dedicated booking paths (Families, Teenagers, Adults, Professionals) with tailored intake and consent forms, automated confirmation emails, and double-booking prevention — allowing clients to book, pay, and submit forms in one smooth flow.",
+        client: "Kibble Ferrier Consulting",
+        duration: "1 - 7 Days",
+        location: "United Kingdom",
+        link: "https://kibbleferrierconsulting.com/",
+        gallery: [
+            "/Kibble Ferrier Consulting Laptop Mockup.png"
+        ]
+    },
+    {
+        id: "03",
+        title: "Pivot Point Advisory",
+        slug: "pivot-point-advisory",
+        tag: "Webflow / GSAP",
+        platform: "Webflow Website",
+        industry: "Finance & Real Estate",
+        bgImage: "/PIVOT POINT bg image.jpg",
+        innerImage: "/PIVOT POINT Laptop in Green Glow.png",
+        date: "October 2026",
+        description: "Built a scalable Webflow website for Pivot Point Advisory, a growth advisory firm across the real estate value chain. Engineered reusable components, global CSS variables, variable-driven GSAP animations, and CMS collections so the team can manage content without touching code. Delivered a custom value chain section, aligned service cards with smooth anchor navigation, a restructured menu and footer, and a Data Insights page with an embedded interactive dashboard.",
+        client: "Pivot Point Advisory",
+        duration: "1 - 3 Months",
+        location: "Canada",
+        link: "https://www.pivotpointadvisory.ca/",
+        gallery: [
+            "/PIVOT POINT Laptop in Green Glow.png"
+        ]
+    },
+    {
+        id: "04",
+        title: "The Salon Emporium",
+        slug: "the-salon-emporium",
+        tag: "Figma to WordPress",
+        platform: "WordPress",
+        industry: "Beauty & Wellness",
+        bgImage: "/Salon Emporium bg image.jpg",
+        innerImage: "/Salon Emporium on Stone Pedestal.png",
+        date: "October 2026",
+        description: "Converted a detailed Figma design into a fast, fully editable WordPress (Elementor) pre-launch website for The Salon Emporium, a private salon suite destination on Westheimer Road, Houston. Built custom Elementor widgets using CSS clip-path and CSS variables for angled top bars, cut-corner imagery, cross-fading hero slider with autoplay, and an animated FAQ accordion with FAQ schema — keeping every color, text, and layout control editable directly from the WordPress panel.",
+        client: "The Salon Emporium",
+        duration: "7 - 30 Days",
+        location: "Houston, USA",
+        link: "https://thesalonemporium.com/",
+        gallery: [
+            "/Salon Emporium on Stone Pedestal.png"
+        ]
+    },
+    {
+        id: "05",
         title: "Flyers Cocktail Co.",
         slug: "flyers-cocktail-co",
         tag: "Shopify / Ecommerce",
@@ -19,7 +145,7 @@ export const projects = [
         ]
     },
     {
-        id: "02",
+        id: "06",
         title: "Bite Toothpaste Bits",
         slug: "bite-toothpaste-bits",
         tag: "Shopify / React",
@@ -38,7 +164,7 @@ export const projects = [
         ]
     },
     {
-        id: "03",
+        id: "07",
         title: "Tokyo Headspa",
         slug: "tokyo-headspa",
         tag: "Remix / React",
@@ -57,7 +183,7 @@ export const projects = [
         ]
     },
     {
-        id: "04",
+        id: "08",
         title: "Heveya®",
         slug: "heveya",
         tag: "Shopify / Preact",
@@ -76,7 +202,7 @@ export const projects = [
         ]
     },
     {
-        id: "05",
+        id: "09",
         title: "Zeuss",
         slug: "zeuss",
         tag: "Astro / Storyblok",
@@ -95,7 +221,7 @@ export const projects = [
         ]
     },
     {
-        id: "06",
+        id: "10",
         title: "IX Art Show",
         slug: "ix-art-show",
         tag: "WordPress / Custom",
@@ -114,7 +240,7 @@ export const projects = [
         ]
     },
     {
-        id: "07",
+        id: "11",
         title: "Display Studio",
         slug: "display-care",
         tag: "Sanity / Creative",
@@ -133,7 +259,7 @@ export const projects = [
         ]
     },
     {
-        id: "08",
+        id: "12",
         title: "Light House CU",
         slug: "lighthouse-cu",
         tag: "WordPress / GSAP",
@@ -152,7 +278,7 @@ export const projects = [
         ]
     },
     {
-        id: "09",
+        id: "13",
         title: "Black Star Pastry",
         slug: "black-star-pastry",
         tag: "Shopify / Ecommerce",
@@ -171,7 +297,7 @@ export const projects = [
         ]
     },
     {
-        id: "10",
+        id: "14",
         title: "Power Sheds",
         slug: "power-sheds",
         tag: "Shopify / GSAP",
@@ -190,7 +316,7 @@ export const projects = [
         ]
     },
     {
-        id: "11",
+        id: "15",
         title: "Hey Spud!",
         slug: "hey-spud",
         tag: "Wix / eCommerce",
@@ -209,7 +335,7 @@ export const projects = [
         ]
     },
     {
-        id: "12",
+        id: "16",
         title: "NYC Social Club",
         slug: "nyc-social-club",
         tag: "Wix / Agency",

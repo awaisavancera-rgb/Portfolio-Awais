@@ -170,7 +170,7 @@ export function AllWorks() {
     const [isLoading, setIsLoading] = useState(false);
 
     const platforms = ["Shopify", "WordPress", "Wix", "GHL", "Next.js", "React.js", "Custom Website", "Figma Designs", "Framer Website", "Webflow Website"];
-    const industries = ["Ecommerce", "Fashion", "Tech/SaaS", "Agency", "Architecture"];
+    const industries = ["Ecommerce", "Healthcare & Consulting", "Finance & Real Estate", "Beauty & Wellness", "Fashion", "Tech/SaaS", "Agency", "Architecture"];
 
     const filteredProjects = projects.filter(p => {
         const matchPlatform = selectedPlatform === "All" || p.platform === selectedPlatform;

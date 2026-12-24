@@ -28,7 +28,7 @@ export function NotFoundView() {
         return () => mediaQuery.removeEventListener("change", update);
     }, []);
 
-    const orbitProjects = isCompactOrbit ? projects.slice(0, 8) : projects;
+    const orbitProjects = isCompactOrbit ? projects.slice(0, 8) : projects.slice(0, 12);
 
     useGSAP(
         () => {

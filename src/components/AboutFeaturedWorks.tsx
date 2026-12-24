@@ -237,8 +237,8 @@ export function AboutFeaturedWorks() {
             </div>
 
             {/* 4. Slider / Mobile Carousel */}
-            <div 
-                ref={triggerRef} 
+            <div
+                ref={triggerRef}
                 className={styles.sliderViewport}
                 onScroll={handleScroll}
             >

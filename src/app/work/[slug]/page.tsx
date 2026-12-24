@@ -126,6 +126,31 @@ export default function WorkDetailPage(props: { params: Promise<{ slug: string }
                             className={styles.galleryImage}
                         />
                     ))}
+
+                    {project.highlights && project.highlights.length > 0 && (
+                        <div className={styles.highlightsSection}>
+                            <div className={styles.highlightsHeader}>
+                                <span className={styles.highlightsTag}>WHAT I DID</span>
+                                <span className={styles.highlightsCount}>
+                                    (0{project.highlights.length} AREAS)
+                                </span>
+                            </div>
+                            <div className={styles.highlightsGrid}>
+                                {project.highlights.map((group, gIdx) => (
+                                    <div key={gIdx} className={styles.highlightGroup}>
+                                        <h3 className={styles.highlightHeading}>{group.heading}</h3>
+                                        <ul className={styles.highlightList}>
+                                            {group.items.map((item, iIdx) => (
+                                                <li key={iIdx} className={styles.highlightItem}>
+                                                    {item}
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    )}
                 </div>
             </div>
 
