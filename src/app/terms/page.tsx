@@ -79,7 +79,7 @@ const termsSections: LegalSection[] = [
         title: "Changes & Getting in Touch",
         paragraphs: [
             "I may update these terms occasionally as my services or this website evolve. Whenever I do, the date at the top of the page will reflect the latest version.",
-            "If you have any questions about these terms before starting a project, email me anytime at awaisarain953@gmail.com or call +92 310 3751421.",
+            "If you have any questions about these terms before starting a project, email me anytime at awais@hireawais.com or call +92 310 3751421.",
         ],
     },
 ];

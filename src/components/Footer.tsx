@@ -111,7 +111,7 @@ export function Footer() {
                         <p className={styles.referenceText}>
                             I build expressive, performance-driven websites by blending clean design and native development inside Framer to help creative teams and modern brands stand out with intention.
                         </p>
-                        <a href="mailto:awaisarain953@gmail.com" className="primary-btn">
+                        <a href="mailto:awais@hireawais.com" className="primary-btn">
                             <span className="btnText">EMAIL ME</span>
                             <div className="btnIconCircle">
                                 <div className="arrowTrack">
@@ -141,20 +141,20 @@ export function Footer() {
                             Whether you&apos;re building a brand, designing a product, or
                             simply want to explore an idea, <span className={styles.descriptionHighlight}>I&apos;d love to hear from you.</span>
                         </p>
-                        <div 
+                        <div
                             className={styles.directContact}
                             onMouseLeave={() => setHoveredContact(null)}
                         >
-                            <a 
-                                href="mailto:awaisarain953@gmail.com" 
+                            <a
+                                href="mailto:awais@hireawais.com"
                                 className={`${styles.directContactLink} ${styles.emailLink} ${hoveredContact === "phone" ? styles.dimmedLink : ""}`}
                                 onMouseEnter={() => setHoveredContact("email")}
                             >
-                                <span className={styles.srOnly}>awaisarain953@gmail.com</span>
-                                <WaveText text="awaisarain953@gmail.com" stepDelay={16} />
+                                <span className={styles.srOnly}>awais@hireawais.com</span>
+                                <WaveText text="awais@hireawais.com" stepDelay={16} />
                             </a>
-                            <a 
-                                href="tel:+923103751421" 
+                            <a
+                                href="tel:+923103751421"
                                 className={`${styles.directContactLink} ${styles.phoneText} ${hoveredContact === "email" ? styles.dimmedLink : ""}`}
                                 onMouseEnter={() => setHoveredContact("phone")}
                             >
@@ -200,7 +200,7 @@ export function Footer() {
                 {/* Bottom: Nav Columns */}
                 <div className={styles.bottomWrapper}>
                     {/* Column 1: Main Pages */}
-                    <div 
+                    <div
                         className={`${styles.linksColumn} ${styles.mainNavColumn}`}
                         onMouseLeave={() => setHoveredNav(null)}
                     >
@@ -216,7 +216,7 @@ export function Footer() {
                     </div>
 
                     {/* Column 2: Legal / Terms */}
-                    <div 
+                    <div
                         className={`${styles.linksColumn} ${styles.mainNavColumn}`}
                         onMouseLeave={() => setHoveredNav(null)}
                     >
@@ -232,7 +232,7 @@ export function Footer() {
                     </div>
 
                     {/* Column 3: Social Media */}
-                    <div 
+                    <div
                         className={`${styles.linksColumn} ${styles.mainNavColumn}`}
                         onMouseLeave={() => setHoveredNav(null)}
                     >

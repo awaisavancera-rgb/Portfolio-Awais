@@ -117,7 +117,7 @@ const jsonLd = {
       url: SITE_URL,
       image: `${SITE_URL}/muhammad-awais-main-banner.png`,
       jobTitle: "Creative Web Developer & UI/UX Designer",
-      email: "mailto:awaisarain953@gmail.com",
+      email: "mailto:awais@hireawais.com",
       telephone: "+923103751421",
       address: {
         "@type": "PostalAddress",

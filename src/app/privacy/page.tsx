@@ -26,7 +26,7 @@ const privacySections: LegalSection[] = [
         bullets: [
             "Contact form: your full name, email address, inquiry type (such as Freelance Work or Full-time Job), and the message you write.",
             "Footer newsletter box: your email address if you choose to sign up for updates.",
-            "Direct contact: your email address, phone number, or chat messages if you email awaisarain953@gmail.com, call +92 310 3751421, or message me on WhatsApp or LinkedIn.",
+            "Direct contact: your email address, phone number, or chat messages if you email awais@hireawais.com, call +92 310 3751421, or message me on WhatsApp or LinkedIn.",
         ],
     },
     {
@@ -73,7 +73,7 @@ const privacySections: LegalSection[] = [
         title: "Keeping & Deleting Your Information",
         paragraphs: [
             "I keep past inquiry emails only as long as they're useful for answering your message, referencing ongoing work, or keeping basic business records.",
-            "If you'd like me to delete an old message, update your contact details, or confirm what information I have from our conversation, send a quick email to awaisarain953@gmail.com and I'll handle it promptly.",
+            "If you'd like me to delete an old message, update your contact details, or confirm what information I have from our conversation, send a quick email to awais@hireawais.com and I'll handle it promptly.",
         ],
     },
     {
@@ -82,7 +82,7 @@ const privacySections: LegalSection[] = [
         title: "Updates & Contact",
         paragraphs: [
             "If I ever add new features to the site that change how information is handled — such as analytics or a managed email newsletter — I will update this page before turning them on.",
-            "Questions about your privacy? Reach me directly at awaisarain953@gmail.com or +92 310 3751421 (Karachi, Pakistan).",
+            "Questions about your privacy? Reach me directly at awais@hireawais.com or +92 310 3751421 (Karachi, Pakistan).",
         ],
     },
 ];

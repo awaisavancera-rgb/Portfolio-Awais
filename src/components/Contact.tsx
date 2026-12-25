@@ -8,7 +8,7 @@ const emailSubject = encodeURIComponent("Project Inquiry — Let's Work Together
 const emailBody = encodeURIComponent(
     "Hi Muhammad Awais,\r\n\r\nI visited your portfolio and would love to discuss a project or collaboration with you.\r\n\r\nProject Details:\r\n- \r\n\r\nLooking forward to hearing from you!\r\n\r\nBest regards,"
 );
-const mailtoHref = `mailto:awaisarain953@gmail.com?subject=${emailSubject}&body=${emailBody}`;
+const mailtoHref = `mailto:awais@hireawais.com?subject=${emailSubject}&body=${emailBody}`;
 
 export function Contact() {
 
@@ -76,11 +76,11 @@ export function Contact() {
                     </div>
 
                     <div className={styles.lists}>
-                        <a className={styles.listItem} href="mailto:awaisarain953@gmail.com">
+                        <a className={styles.listItem} href="mailto:awais@hireawais.com">
                             <div className={styles.listItemContent}>
                                 <div className={styles.textRollWrapper}>
-                                    <span className={styles.listItemText}>awaisarain953@gmail.com</span>
-                                    <span className={styles.listItemTextHover}>awaisarain953@gmail.com</span>
+                                    <span className={styles.listItemText}>awais@hireawais.com</span>
+                                    <span className={styles.listItemTextHover}>awais@hireawais.com</span>
                                 </div>
                                 <ArrowUpRight className={styles.icon} />
                             </div>
@@ -102,7 +102,7 @@ export function Contact() {
                             </div>
                         </a>
 
-                        <a target="_blank" rel="noopener noreferrer" className={styles.listItem} href="mailto:awaisarain953@gmail.com">
+                        <a target="_blank" rel="noopener noreferrer" className={styles.listItem} href="mailto:awais@hireawais.com">
                             <div className={styles.listItemContent}>
                                 <div className={styles.textRollWrapper}>
                                     <span className={styles.listItemText}>Office: Karachi, Pakistan.</span>

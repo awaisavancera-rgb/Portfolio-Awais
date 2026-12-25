@@ -26,7 +26,7 @@ export function ContactDark() {
         setStatusMessage("");
 
         try {
-            const response = await fetch("https://formsubmit.co/ajax/awaisarain953@gmail.com", {
+            const response = await fetch("https://formsubmit.co/ajax/awais@hireawais.com", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -58,11 +58,11 @@ export function ContactDark() {
                 }, 6000);
             } else {
                 setStatus("error");
-                setStatusMessage("Could not send message. Please email directly at awaisarain953@gmail.com.");
+                setStatusMessage("Could not send message. Please email directly at awais@hireawais.com.");
             }
         } catch {
             setStatus("error");
-            setStatusMessage("Network error. Please email directly at awaisarain953@gmail.com.");
+            setStatusMessage("Network error. Please email directly at awais@hireawais.com.");
         }
     };
 
@@ -174,8 +174,8 @@ export function ContactDark() {
                                 {status === "loading"
                                     ? "SENDING..."
                                     : status === "success"
-                                    ? "MESSAGE SENT ✓"
-                                    : "GET IN TOUCH"}
+                                        ? "MESSAGE SENT ✓"
+                                        : "GET IN TOUCH"}
                             </span>
                             <div className="btnIconCircle">
                                 <div className="arrowTrack">
@@ -199,9 +199,8 @@ export function ContactDark() {
 
                         {statusMessage && (
                             <p
-                                className={`${styles.statusFeedback} ${
-                                    status === "success" ? styles.statusSuccess : styles.statusError
-                                }`}
+                                className={`${styles.statusFeedback} ${status === "success" ? styles.statusSuccess : styles.statusError
+                                    }`}
                             >
                                 {statusMessage}
                             </p>

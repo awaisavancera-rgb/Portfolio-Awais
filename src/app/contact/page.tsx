@@ -65,7 +65,7 @@ export default function ContactPage() {
 
                     <div className={styles.rightColumn}>
                         <div className={styles.lists}>
-                            <Link href="mailto:awaisarain953@gmail.com" target="_blank" className={styles.listItem}>
+                            <Link href="mailto:awais@hireawais.com" target="_blank" className={styles.listItem}>
                                 <div className={styles.listItemContent}>
                                     <div className={styles.textRollWrapper}>
                                         <span className={styles.listItemText}>Location: Karachi, Pakistan.</span>
@@ -104,11 +104,11 @@ export default function ContactPage() {
                                 </div>
                             </Link>
 
-                            <Link href="mailto:awaisarai953@gmail.com" className={styles.listItem}>
+                            <Link href="mailto:awais@hireawais.com" className={styles.listItem}>
                                 <div className={styles.listItemContent}>
                                     <div className={styles.textRollWrapper}>
-                                        <span className={styles.listItemText}>awaisarai953@gmail.com</span>
-                                        <span className={styles.listItemTextHover}>awaisarai953@gmail.com</span>
+                                        <span className={styles.listItemText}>awais@hireawais.com</span>
+                                        <span className={styles.listItemTextHover}>awais@hireawais.com</span>
                                     </div>
                                     <ArrowUpRight className={styles.icon} />
                                 </div>

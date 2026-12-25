@@ -132,11 +132,11 @@ export function LegalPage({
                         <div className={styles.metaItem}>
                             <span className={styles.metaLabel}>Direct Email</span>
                             <a
-                                href="mailto:awaisarain953@gmail.com"
+                                href="mailto:awais@hireawais.com"
                                 className={`${styles.metaValue} ${styles.waveLink}`}
                             >
-                                <span className={styles.srOnly}>awaisarain953@gmail.com</span>
-                                <WaveText text="awaisarain953@gmail.com" stepDelay={16} />
+                                <span className={styles.srOnly}>awais@hireawais.com</span>
+                                <WaveText text="awais@hireawais.com" stepDelay={16} />
                             </a>
                         </div>
                     </div>
@@ -171,9 +171,9 @@ export function LegalPage({
                                 If anything here feels unclear before we work together, feel free to reach out directly.
                             </p>
                             <div className={styles.sidebarActions}>
-                                <a href="mailto:awaisarain953@gmail.com" className={styles.inlineLink}>
-                                    <span className={styles.srOnly}>awaisarain953@gmail.com</span>
-                                    <WaveText text="awaisarain953@gmail.com" stepDelay={16} />
+                                <a href="mailto:awais@hireawais.com" className={styles.inlineLink}>
+                                    <span className={styles.srOnly}>awais@hireawais.com</span>
+                                    <WaveText text="awais@hireawais.com" stepDelay={16} />
                                     <ArrowUpRight size={15} className={styles.inlineLinkIcon} />
                                 </a>
                                 <Link href={relatedPage.href} className={styles.inlineLink}>
