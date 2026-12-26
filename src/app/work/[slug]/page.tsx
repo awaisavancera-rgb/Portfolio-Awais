@@ -7,7 +7,7 @@ import { projects } from "@/data/projects";
 import { ProjectCard } from "@/components/AllWorks";
 import styles from "./workDetail.module.css";
 import { Footer } from "@/components/Footer";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 
 export default function WorkDetailPage(props: { params: Promise<{ slug: string }> }) {
     const params = use(props.params);
@@ -100,15 +100,31 @@ export default function WorkDetailPage(props: { params: Promise<{ slug: string }
                             </div>
                         </div>
 
-                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="primary-btn" style={{ marginTop: '20px' }}>
-                            <span className="btnText">LIVE WEBSITE</span>
-                            <div className="btnIconCircle">
-                                <div className="arrowTrack">
-                                    <ArrowRight className="arrowIconPrimary" size={16} />
-                                    <ArrowRight className="arrowIconSecondary" size={16} />
+                        <div className={styles.ctaButtonsRow}>
+                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="primary-btn">
+                                <span className="btnText">LIVE WEBSITE</span>
+                                <div className="btnIconCircle">
+                                    <div className="arrowTrack">
+                                        <ArrowRight className="arrowIconPrimary" size={16} />
+                                        <ArrowRight className="arrowIconSecondary" size={16} />
+                                    </div>
                                 </div>
-                            </div>
-                        </a>
+                            </a>
+
+                            <a
+                                href={`mailto:awais@hireawais.com?subject=${encodeURIComponent(`Project Inquiry — ${project.title}`)}&body=${encodeURIComponent(`Hi Muhammad Awais,\r\n\r\nI just saw your "${project.title}" project on your portfolio and would love to discuss a similar project with you.\r\n\r\nProject Details:\r\n- \r\n\r\nBest regards,`)}`}
+                                className="primary-btn"
+                                aria-label={`Email Muhammad Awais about ${project.title}`}
+                            >
+                                <span className="btnText">EMAIL ME</span>
+                                <div className="btnIconCircle">
+                                    <div className="arrowTrack">
+                                        <Mail className="arrowIconPrimary" size={15} strokeWidth={2.2} />
+                                        <Mail className="arrowIconSecondary" size={15} strokeWidth={2.2} />
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
                     </div>
                 </div>
 

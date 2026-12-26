@@ -103,6 +103,14 @@
     gap: 15px;
 }
 
+.ctaButtonsRow {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
 .infoItemWrapper {
     display: flex;
     flex-direction: column;
