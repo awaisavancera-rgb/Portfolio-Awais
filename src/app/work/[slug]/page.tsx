@@ -101,16 +101,6 @@ export default function WorkDetailPage(props: { params: Promise<{ slug: string }
                         </div>
 
                         <div className={styles.ctaButtonsRow}>
-                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="primary-btn">
-                                <span className="btnText">LIVE WEBSITE</span>
-                                <div className="btnIconCircle">
-                                    <div className="arrowTrack">
-                                        <ArrowRight className="arrowIconPrimary" size={16} />
-                                        <ArrowRight className="arrowIconSecondary" size={16} />
-                                    </div>
-                                </div>
-                            </a>
-
                             <a
                                 href={`mailto:awais@hireawais.com?subject=${encodeURIComponent(`Project Inquiry — ${project.title}`)}&body=${encodeURIComponent(`Hi Muhammad Awais,\r\n\r\nI just saw your "${project.title}" project on your portfolio and would love to discuss a similar project with you.\r\n\r\nProject Details:\r\n- \r\n\r\nBest regards,`)}`}
                                 className="primary-btn"
@@ -124,24 +114,45 @@ export default function WorkDetailPage(props: { params: Promise<{ slug: string }
                                     </div>
                                 </div>
                             </a>
+
+                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="primary-btn">
+                                <span className="btnText">LIVE WEBSITE</span>
+                                <div className="btnIconCircle">
+                                    <div className="arrowTrack">
+                                        <ArrowRight className="arrowIconPrimary" size={16} />
+                                        <ArrowRight className="arrowIconSecondary" size={16} />
+                                    </div>
+                                </div>
+                            </a>
                         </div>
                     </div>
                 </div>
 
                 {/* Right Scrollable Gallery */}
                 <div className={styles.rightGallery}>
-                    {project.gallery?.map((imgUrl: string, idx: number) => (
-                        <Image
-                            key={idx}
-                            src={imgUrl}
-                            alt={`${project.title} image ${idx + 1}`}
-                            width={1200}
-                            height={800}
-                            sizes="(max-width: 768px) 100vw, 65vw"
-                            priority={idx === 0}
-                            className={styles.galleryImage}
-                        />
-                    ))}
+                    {project.gallery?.map((imgUrl: string, idx: number) =>
+                        imgUrl.endsWith(".webp") ? (
+                            <img
+                                key={idx}
+                                src={imgUrl}
+                                alt={`${project.title} full page preview`}
+                                loading="lazy"
+                                decoding="async"
+                                className={styles.galleryImage}
+                            />
+                        ) : (
+                            <Image
+                                key={idx}
+                                src={imgUrl}
+                                alt={`${project.title} image ${idx + 1}`}
+                                width={1200}
+                                height={800}
+                                sizes="(max-width: 768px) 100vw, 65vw"
+                                priority={idx === 0}
+                                className={styles.galleryImage}
+                            />
+                        )
+                    )}
 
                     {project.highlights && project.highlights.length > 0 && (
                         <div className={styles.highlightsSection}>

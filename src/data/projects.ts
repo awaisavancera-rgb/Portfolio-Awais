@@ -39,7 +39,8 @@ export const projects: ProjectItem[] = [
         location: "St. Augustine, Florida, USA",
         link: "https://matanzaschiropractic.com",
         gallery: [
-            "/Matanzas Chiropractic Laptop Mockup.png"
+            "/Matanzas Chiropractic Laptop Mockup.png",
+            "/matanzas-chiropractic-full-page.webp"
         ],
         highlights: [
             {
@@ -84,7 +85,8 @@ export const projects: ProjectItem[] = [
         location: "United Kingdom",
         link: "https://kibbleferrierconsulting.com/",
         gallery: [
-            "/Kibble Ferrier Consulting Laptop Mockup.png"
+            "/Kibble Ferrier Consulting Laptop Mockup.png",
+            "/kibble-ferrier-consulting-full-page.webp"
         ]
     },
     {
@@ -103,7 +105,8 @@ export const projects: ProjectItem[] = [
         location: "Canada",
         link: "https://www.pivotpointadvisory.ca/",
         gallery: [
-            "/PIVOT POINT Laptop in Green Glow.png"
+            "/PIVOT POINT Laptop in Green Glow.png",
+            "/pivot-point-advisory-full-page.webp"
         ]
     },
     {
@@ -122,7 +125,8 @@ export const projects: ProjectItem[] = [
         location: "Houston, USA",
         link: "https://thesalonemporium.com/",
         gallery: [
-            "/Salon Emporium on Stone Pedestal.png"
+            "/Salon Emporium on Stone Pedestal.png",
+            "/the-salon-emporium-full-page.webp"
         ]
     },
     {
