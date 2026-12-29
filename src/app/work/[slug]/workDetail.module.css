@@ -69,7 +69,7 @@
 
 .leftSidebar {
     position: sticky;
-    top: 130px;
+    top: 20px;
     place-content: flex-start;
     flex-direction: column;
     align-items: flex-start;
