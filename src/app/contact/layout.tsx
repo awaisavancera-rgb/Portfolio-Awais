@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
     title: "Contact",
     description:
-        "Get in touch with Muhammad Awais for freelance web development, Shopify stores, Next.js apps, or full-time opportunities.",
+        "Get in touch with Muhammad Awais, Website Developer & AI Automation Expert, for custom websites, Shopify/WordPress/Webflow builds, SEO, or AI automation projects.",
     alternates: { canonical: "/contact" },
 };
 

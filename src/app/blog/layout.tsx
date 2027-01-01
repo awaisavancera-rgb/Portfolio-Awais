@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
     title: "Blog & Insights",
     description:
-        "Notes and articles by Muhammad Awais on frontend engineering, micro-interactions, Next.js performance, and AI automation.",
+        "Notes and articles by Muhammad Awais on website development, Next.js performance, technical SEO, and AI automation.",
     alternates: { canonical: "/blog" },
 };
 
